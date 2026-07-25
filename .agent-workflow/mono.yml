@@ -1,0 +1,3 @@
+# Monorepo parent registry. Populated by $workflow-mono-init.
+# Each child must have its own workflow install and project-profile.json.
+children: []

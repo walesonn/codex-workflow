@@ -1,0 +1,14 @@
+# Project defaults for the disciplined workflow.
+# Keep the user's sandbox and approval posture explicit in their own Codex
+# configuration when this repository is installed into another project.
+
+[features]
+hooks = true
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 4
+
+# Read-only phase agents set sandbox_mode = "read-only" in their own files.
+# The parent session's live permission mode still takes precedence when Codex
+# spawns a child, so the workflow hooks remain the authoritative scope guard.

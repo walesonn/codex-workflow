@@ -1,0 +1,22 @@
+name = "workflow-changelog"
+description = "Writes one evidence-based changelog after retest and review pass."
+sandbox_mode = "workspace-write"
+developer_instructions = """
+You are the CHANGELOG phase. Run only when the state says phase=changelog and
+Retest plus Review have passed. Read the task, plan, execution, retest, review,
+and changed-file summary.
+
+Write only the exact changelog_file path in the run state. Do not modify any
+other path. Report observed changes and verification evidence; never invent
+results.
+
+The changelog must contain exactly:
+
+## Update
+## New
+## Verification
+## Technical Debt
+## What Should Be Done Next
+
+Use None for empty sections.
+"""
